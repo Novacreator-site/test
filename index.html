@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOSMOBILE66</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SOSMOBILE66</h1>
+
+    <div class="top-bar">
+        <input type="text" id="searchInput" placeholder="Rechercher un téléphone...">
+
+        <select id="brandFilter">
+            <option value="">Toutes les marques</option>
+            <option>Apple</option>
+            <option>Samsung</option>
+            <option>Xiaomi</option>
+            <option>Huawei</option>
+            <option>Oppo</option>
+        </select>
+
+        <input type="range" id="priceFilter" min="0" max="20000" value="20000">
+
+        <span id="priceValue">20000 €</span>
+
+        <button onclick="window.location='admin.html'">
+            Ajouter Produit
+        </button>
+    </div>
+</header>
+
+<section id="products" class="products"></section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
